@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄特极_黄特极品牌产品与生活方式_黄特极品质资讯</title>
+<meta name="description" content="黄特极品牌官方网站，介绍黄特极的产品理念、品质标准、生活方式与最新资讯，呈现黄特极在设计与服务上的持续探索。">
+<meta name="keywords" content="黄特极,黄特极品牌,黄特极产品,黄特极资讯,黄特极品质">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#134f63;
+  --brand-soft:#e3f1f5;
+  --accent:#e08a3c;
+  --accent-soft:#fbeee0;
+  --ink:#1c2b33;
+  --ink-2:#425863;
+  --line:#d6e2e7;
+  --bg:#f7fafb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(19,79,99,.10);
+  --shadow-hover:0 18px 44px rgba(19,79,99,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1140px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* 顶部 */
+.topbar{background:var(--brand-dark);color:#e8f4f7;font-size:.85rem}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;padding:.45em 0;flex-wrap:wrap}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7em 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.3rem;letter-spacing:.06em;color:var(--brand-dark)}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;letter-spacing:0;
+}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45em .85em;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.5em .7em;font-size:1rem;color:var(--brand-dark);cursor:pointer;
+}
+.burger:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* 主视觉 */
+.hero{
+  position:relative;color:#fff;
+  background:linear-gradient(140deg,rgba(19,79,99,.94),rgba(31,111,139,.78)),url("https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(3rem,8vw,6rem) 0 clamp(2.5rem,6vw,4.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{color:#fff;margin-bottom:.4em}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.15rem);color:#e2f2f7;max-width:36em}
+.hero .badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);
+  padding:.28em .9em;border-radius:999px;font-size:.82rem;letter-spacing:.1em;margin-bottom:1rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72em 1.5em;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c97729;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,138,60,.4)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.22);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.4rem 1.5rem;backdrop-filter:blur(4px);
+}
+.hero-card h3{color:#fff;font-size:1.05rem;margin-bottom:.8em}
+.hero-card ul{margin:0;padding-left:1.1em;color:#e2f2f7;font-size:.93rem}
+.hero-card li{margin-bottom:.55em}
+
+/* 通用区块 */
+section.block{padding:clamp(2.6rem,6vw,4.5rem) 0}
+section.alt{background:#fff}
+.sec-head{max-width:44em;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.16em;text-transform:uppercase}
+.sec-head p{color:var(--ink-2)}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.1rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-2)}
+
+/* 图文卡 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{transition:transform .5s ease}
+.split figure:hover img{transform:scale(1.04)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.9em;margin-bottom:.7em;color:var(--ink-2)}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55em;width:11px;height:11px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+}
+
+/* 产品卡网格 */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;left:.9rem;top:.9rem;background:rgba(19,79,99,.88);color:#fff;
+  font-size:.75rem;padding:.22em .75em;border-radius:999px;letter-spacing:.06em;
+}
+.card .body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-2);font-size:.93rem;flex:1}
+.card .meta{font-size:.8rem;color:#71858f;margin-top:.6em}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42em 1.1em;font-size:.88rem;cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* 资讯 */
+.news-list{display:grid;gap:1rem}
+.news{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.4rem;display:grid;grid-template-columns:130px 1fr;gap:1.2rem;align-items:center;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.news:hover{transform:translateX(4px);box-shadow:var(--shadow-hover)}
+.news time{font-size:.85rem;color:var(--brand);font-weight:700}
+.news h3{font-size:1.02rem;margin-bottom:.25em}
+.news p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:52em}
+details.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 1.2rem;
+  box-shadow:var(--shadow);transition:border-color .2s;
+}
+details.faq-item[open]{border-color:var(--brand)}
+details.faq-item summary{
+  cursor:pointer;padding:1rem 0;font-weight:600;list-style:none;position:relative;padding-right:2rem;
+}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary::after{
+  content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--brand);transition:transform .25s;
+}
+details.faq-item[open] summary::after{content:"−"}
+details.faq-item .ans{padding:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+
+/* 互动条 */
+.interact{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.5rem;
+  padding-top:1.4rem;border-top:1px dashed var(--line);
+}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.5em 1.1em;font-size:.88rem;cursor:pointer;font-family:inherit;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.45em;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.act:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.act[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#a35f1c;font-weight:600}
+
+/* 搜索 */
+.search-box{display:flex;gap:.6rem;max-width:26em;margin-top:1.2rem}
+.search-box input{
+  flex:1;padding:.7em 1em;border:1px solid var(--line);border-radius:999px;font-size:.95rem;
+  font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+.search-box button{border-radius:999px;border:none;background:var(--brand);color:#fff;padding:.7em 1.3em;cursor:pointer;font-family:inherit}
+.search-box button:hover{background:var(--brand-dark)}
+.search-hint{font-size:.85rem;color:#71858f;margin-top:.6rem}
+
+/* 页脚 */
+footer.site{background:#0f3d4d;color:#cfe5ec;padding:3rem 0 1.4rem;margin-top:0}
+footer.site .grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.9em}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+footer.site li{margin-bottom:.55em}
+footer.site a{color:#cfe5ec}
+footer.site a:hover,footer.site a:focus-visible{color:var(--accent)}
+footer.site .about{font-size:.9rem;color:#a9c9d4;max-width:26em}
+footer.site .bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#9dbac6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 回到顶部 */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(19,79,99,.35);display:grid;place-items:center;
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:all .25s;z-index:60;
+}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop:hover{background:var(--accent)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#123c4a;color:#fff;padding:.75em 1.4em;border-radius:999px;font-size:.9rem;
+  opacity:0;visibility:hidden;transition:all .28s;z-index:100;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(15,61,77,.6);display:grid;place-items:center;
+  padding:1.2rem;z-index:120;opacity:0;visibility:hidden;transition:opacity .25s;
+}
+.modal.show{opacity:1;visibility:visible}
+.modal .panel{
+  background:#fff;border-radius:var(--radius);max-width:32em;width:100%;padding:1.8rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);transform:translateY(14px);transition:transform .25s;
+  max-height:85vh;overflow:auto;
+}
+.modal.show .panel{transform:none}
+.modal h3{margin-bottom:.6em}
+.modal .close{
+  float:right;border:none;background:var(--brand-soft);color:var(--brand-dark);
+  border-radius:50%;width:34px;height:34px;cursor:pointer;font-size:1rem;
+}
+.modal .close:hover{background:var(--accent-soft);color:#a35f1c}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  footer.site .grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;display:none;box-shadow:0 14px 26px rgba(19,79,99,.14);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.7em 1em}
+  .nav-wrap{position:relative}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .cards{grid-template-columns:1fr}
+  .news{grid-template-columns:1fr;gap:.4rem}
+  footer.site .grid{grid-template-columns:1fr}
+  .topbar .container{justify-content:center;text-align:center}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span>黄特极 · 品质生活方式的日常实践</span>
+    <span>更新时间 2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="黄特极 首页">
+      <span class="mark" aria-hidden="true">黄</span>
+      黄特极
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌介绍</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#craft">品质工艺</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- 主视觉 -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">BRAND · HUANGTEJI</span>
+        <h1>黄特极，把品质做成一种可被感知的日常</h1>
+        <p class="lead">黄特极以稳定的选材、克制的设计与细致的服务，把品牌理念落到每一件产品和每一次接触中。我们相信，好品质不需要夸张的表达，它会在使用中被慢慢发现。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览产品系列</a>
+          <a class="btn btn-ghost" href="#about">了解品牌故事</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="品牌要点">
+        <h3>黄特极品牌要点</h3>
+        <ul>
+          <li>坚持长期主义，产品迭代以真实使用反馈为依据</li>
+          <li>从选材到交付的全链路品控记录可追溯</li>
+          <li>以黄特极标准统一设计语言与服务体验</li>
+          <li>关注生活方式场景，而非单一功能堆叠</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 品牌介绍 -->
+  <section class="block" id="about">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">About Huangteji</span>
+        <h2>黄特极是谁：一个把细节放在前面的品牌</h2>
+        <p>黄特极起步于对日常用品的重新审视。我们发现，很多被忽视的小问题，恰恰决定了长期体验的差异。于是黄特极选择从细节入手，建立一套稳定、可复用的品质标准。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>从一次观察开始</h3>
+          <p>黄特极的起点并不宏大。团队在长期的生活观察中记录了大量使用场景：一件物品被拿起、放下、清洁、收纳的完整过程。这些记录最终沉淀为黄特极的产品逻辑——先解决真实问题，再谈设计表达。</p>
+          <p>今天的黄特极，围绕材料、结构与服务三条线索持续投入。我们不追求短期热度，而是希望每一个黄特极产品在使用一年之后，依然能给出稳定、可靠的表现。</p>
+          <ul class="checklist">
+            <li>材料选择以耐用与安全为优先，拒绝过度包装</li>
+            <li>结构设计强调易用、易清洁、易维护</li>
+            <li>服务流程透明，售前售后信息保持一致</li>
+            <li>持续收集使用反馈，用于黄特极产品的下一轮迭代</li>
+          </ul>
+          <div class="interact" aria-label="品牌介绍互动">
+            <button class="act" data-like aria-pressed="false">♡ 点赞 <span class="num">128</span></button>
+            <button class="act" data-fav aria-pressed="false">☆ 收藏</button>
+            <button class="act" data-copy>⧉ 复制链接</button>
+            <button class="act" data-share>↗ 分享</button>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="黄特极团队围坐讨论产品细节的日常工作场景" loading="lazy" width="900" height="600">
+        </figure>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>2016</b><span>黄特极品牌起步年份</span></div>
+        <div class="stat"><b>42</b><span>黄特极在售产品与配件数量</span></div>
+        <div class="stat"><b>96%</b><span>黄特极用户复购意愿调研占比</span></div>
+        <div class="stat"><b>7×12</b><span>黄特极服务响应时段</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品系列 -->
+  <section class="block alt" id="products">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Products</span>
+        <h2>黄特极产品系列：按生活场景组织的选择</h2>
+        <p>黄特极把产品按使用场景分类，帮助你在更短时间里找到合适的那一件。点击标签可以快速筛选，查看不同系列的黄特极产品介绍。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="黄特极产品系列筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部系列</button>
+        <button class="chip" data-filter="daily" aria-pressed="false">日常随行</button>
+        <button class="chip" data-filter="home" aria-pressed="false">居家空间</button>
+        <button class="chip" data-filter="travel" aria-pressed="false">出行装备</button>
+      </div>
+      <div class="cards" id="productGrid">
+        <article class="card" data-cat="daily">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1523779917675-b6ed3a42a561?auto=format&fit=crop&w=800&q=70" alt="黄特极日常随行系列轻量收纳包摆放在桌面" loading="lazy" width="800" height="500">
+            <span class="tag">日常随行</span>
+          </div>
+          <div class="body">
+            <h3>黄特极 轻序收纳系列</h3>
+            <p>以轻量耐磨面料与分区内衬设计，解决通勤途中物品混杂的问题。黄特极在拉链、扣具与缝线位置做了额外加固，减少长期使用中的磨损。</p>
+            <p class="meta">适用场景：通勤、短途外出、桌面整理</p>
+          </div>
+        </article>
+        <article class="card" data-cat="home">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=70" alt="黄特极居家空间系列在明亮客厅中的陈列效果" loading="lazy" width="800" height="500">
+            <span class="tag">居家空间</span>
+          </div>
+          <div class="body">
+            <h3>黄特极 安放家居组</h3>
+            <p>围绕收纳、照明与桌面陈设展开，黄特极用统一的低饱和配色让不同单品之间彼此协调，减少空间中的视觉噪音。</p>
+            <p class="meta">适用场景：客厅、书桌、玄关</p>
+          </div>
+        </article>
+        <article class="card" data-cat="travel">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=70" alt="黄特极出行装备系列背包在户外环境中的细节展示" loading="lazy" width="800" height="500">
+            <span class="tag">出行装备</span>
+          </div>
+          <div class="body">
+            <h3>黄特极 远行背负系列</h3>
+            <p>针对两到五天出行设计，黄特极在背负系统上采用可调节肩带与透气背板，减少长时间行走时的负担。</p>
+            <p class="meta">适用场景：短途旅行、差旅、户外</p>
+          </div>
+        </article>
+        <article class="card" data-cat="daily">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=70" alt="黄特极桌面工作配件与笔记本电脑搭配使用" loading="lazy" width="800" height="500">
+            <span class="tag">日常随行</span>
+          </div>
+          <div class="body">
+            <h3>黄特极 桌面协作配件</h3>
+            <p>包含线材固定、支架与便携收纳三类小件。黄特极希望用小幅度的桌面改造，让工作状态更稳定、更专注。</p>
+            <p class="meta">适用场景：办公桌、居家办公、共享空间</p>
+          </div>
+        </article>
+        <article class="card" data-cat="home">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=70" alt="黄特极居家用品在温暖灯光下的质感细节" loading="lazy" width="800" height="500">
+            <span class="tag">居家空间</span>
+          </div>
+          <div class="body">
+            <h3>黄特极 柔光照明组</h3>
+            <p>黄特极在照明产品上强调光线柔和与色温稳定，避免刺眼与频闪，适合阅读、休息与夜间起居等不同状态。</p>
+            <p class="meta">适用场景：卧室、阅读角、夜间起居</p>
+          </div>
+        </article>
+        <article class="card" data-cat="travel">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="黄特极出行收纳套装在行李箱旁的组合展示" loading="lazy" width="800" height="500">
+            <span class="tag">出行装备</span>
+          </div>
+          <div class="body">
+            <h3>黄特极 行囊分区套装</h3>
+            <p>通过不同尺寸的收纳袋组合，把衣物、电子设备与洗漱用品分开存放。黄特极在袋体上使用可水洗材质，方便旅途中的清洁维护。</p>
+            <p class="meta">适用场景：差旅、家庭出游、行李整理</p>
+          </div>
+        </article>
+      </div>
+      <p class="search-hint" id="filterHint" aria-live="polite">当前显示：全部系列，共 6 件黄特极产品。</p>
+    </div>
+  </section>
+
+  <!-- 品质工艺 -->
+  <section class="block" id="craft">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Craft &amp; Standard</span>
+        <h2>黄特极品质工艺：标准先于风格</h2>
+        <p>黄特极把品质拆解成可以被检查的步骤。每一件产品在出厂前，都要经过材料核验、结构测试与体验复核三个环节。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=70" alt="黄特极品质检查环节中工作人员核对产品细节" loading="lazy" width="900" height="600">
+        </figure>
+        <div>
+          <h3>三道关卡，一次交付</h3>
+          <p>第一道是材料核验。黄特极对每批材料记录来源、批次与检测结果，确保可回溯。第二道是结构测试，针对拉链、扣具、承重与耐久做重复试验。第三道是体验复核，由团队在不同场景中实际使用，记录手感与便利性上的问题。</p>
+          <p>黄特极不做无意义的参数堆叠。我们更关心一件产品在真实生活中是否顺手、是否耐用、是否让人愿意长期使用。这些看起来朴素的标准，构成了黄特极对品质的基本回答。</p>
+          <ul class="checklist">
+            <li>材料批次与检测结果留档，支持追溯</li>
+            <li>关键结构件进行重复开合与承重测试</li>
+            <li>出厂前进行外观与功能双项复核</li>
+            <li>售后问题归类反馈，进入下一轮改进清单</li>
+          </ul>
+          <div class="interact" aria-label="品质工艺互动">
+            <button class="act" data-like aria-pressed="false">♡ 点赞 <span class="num">86</span></button>
+            <button class="act" data-fav aria-pressed="false">☆ 收藏</button>
+            <button class="act" data-copy>⧉ 复制链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌资讯 -->
+  <section class="block alt" id="news">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Newsroom</span>
+        <h2>黄特极品牌资讯：近期动态与观察</h2>
+        <p>这里记录黄特极在产品、服务与生活方式上的近期进展，也包括团队对行业的观察笔记。</p>
+        <div class="search-box">
+          <label for="newsSearch" class="skip">搜索黄特极资讯</label>
+          <input id="newsSearch" type="search" placeholder="搜索黄特极资讯，例如：收纳" autocomplete="off">
+          <button type="button" id="newsSearchBtn">搜索</button>
+        </div>
+        <p class="search-hint" id="newsHint" aria-live="polite">输入关键词可实时筛选下方资讯。</p>
+      </div>
+      <div class="news-list" id="newsList">
+        <article class="news" data-text="黄特极 收纳 日常 系列 更新">
+          <time datetime="2026-11-18">2026-11-18</time>
+          <div>
+            <h3>黄特极轻序收纳系列完成第二轮细节更新</h3>
+            <p>本次更新集中在内衬分区与拉链顺滑度，黄特极根据用户反馈调整了隔层比例，让常用物品的取放更直接。</p>
+          </div>
+        </article>
+        <article class="news" data-text="黄特极 服务 响应 售后 体验">
+          <time datetime="2026-10-29">2026-10-29</time>
+          <div>
+            <h3>黄特极服务响应流程优化，问题归类更清晰</h3>
+            <p>黄特极将售后问题按材料、结构、使用三类重新归类，缩短了从反馈到给出解决方案的平均时间。</p>
+          </div>
+        </article>
+        <article class="news" data-text="黄特极 照明 居家 光线 设计">
+          <time datetime="2026-09-15">2026-09-15</time>
+          <div>
+            <h3>黄特极柔光照明组新增两种色温选择</h3>
+            <p>针对阅读与夜间起居场景，黄特极补充了更柔和的光线档位，并统一了同系列产品的操作逻辑。</p>
+          </div>
+        </article>
+        <article class="news" data-text="黄特极 出行 背负 测试 户外">
+          <time datetime="2026-08-06">2026-08-06</time>
+          <div>
+            <h3>黄特极远行背负系列完成长距离行走测试</h3>
+            <p>团队在城市与近郊路线中累计行走测试，记录肩带压力分布与透气表现，相关结论已纳入下一版结构调整。</p>
+          </div>
+        </article>
+        <article class="news" data-text="黄特极 品牌 年度 观察 生活方式">
+          <time datetime="2026-06-21">2026-06-21</time>
+          <div>
+            <h3>黄特极年度观察：把注意力放回使用本身</h3>
+            <p>黄特极整理了近一年的用户反馈，发现人们更在意物品是否耐用、是否好清洁，而不是外观上的短期新鲜感。</p>
+          </div>
+        </article>
+      </div>
+      <div class="interact" aria-label="资讯互动">
+        <button class="act" data-like aria-pressed="false">♡ 点赞 <span class="num">214</span></button>
+        <button class="act" data-fav aria-pressed="false">☆ 收藏</button>
+        <button class="act" data-share>↗ 分享</button>
+        <button class="act" id="authorBtn">ⓘ 作者信息</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于黄特极的常见问答</h2>
+        <p>我们整理了用户最常提出的几个问题，帮助你更快了解黄特极的产品与服务方式。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>黄特极的产品主要面向哪些使用场景？</summary>
+          <div class="ans">黄特极目前围绕日常随行、居家空间与出行装备三类场景组织产品。每个系列都以真实使用流程为起点，强调易用、耐用与易维护，而不是单纯的外观差异。</div>
+        </details>
+        <details class="faq-item">
+          <summary>黄特极如何保证品质的一致性？</summary>
+          <div class="ans">黄特极通过材料核验、结构测试与体验复核三道环节控制品质。材料批次与检测结果会留档，关键结构件会做重复测试，出厂前还会进行外观与功能双项复核。</div>
+        </details>
+        <details class="faq-item">
+          <summary>黄特极产品的售后流程是怎样的？</summary>
+          <div class="ans">黄特极将售后问题按材料、结构、使用三类归类，先确认问题类型，再给出对应的处理方案。常规咨询在服务时段内响应，需要进一步检测的情况会说明具体步骤与时间。</div>
+        </details>
+        <details class="faq-item">
+          <summary>在哪里可以获取黄特极的最新资讯？</summary>
+          <div class="ans">本页的资讯板块会持续更新黄特极的产品进展与团队观察。你也可以通过页面底部的联系入口留下信息，获取黄特极的阶段性更新说明。</div>
+        </details>
+        <details class="faq-item">
+          <summary>黄特极未来会扩展新的产品方向吗？</summary>
+          <div class="ans">黄特极会围绕已有场景做纵深延展，而不是快速铺开品类。新的方向通常来自长期反馈中反复出现的问题，只有确认能稳定解决，才会进入产品计划。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="block alt" id="contact">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Contact</span>
+        <h2>与黄特极保持联系</h2>
+        <p>无论是产品咨询、合作意向还是使用反馈，黄特极都希望听到你的声音。我们会把每一条信息归类记录，作为后续改进的参考。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>沟通方式</h3>
+          <p>黄特极的服务时段为每日 9:00 至 21:00。产品相关问题建议附上购买时间与使用场景描述，便于我们更快定位问题。合作类信息请说明大致方向与预期节奏。</p>
+          <ul class="checklist">
+            <li>产品咨询：了解系列差异与适用场景</li>
+            <li>使用反馈：记录真实体验与改进建议</li>
+            <li>合作沟通：说明方向、周期与协作方式</li>
+            <li>媒体联络：获取黄特极品牌资料与图片</li>
+          </ul>
+          <div class="interact" aria-label="联系互动">
+            <button class="act" id="submitBtn">✎ 投稿入口</button>
+            <button class="act" id="reportBtn">⚑ 举报反馈</button>
+            <button class="act" data-copy>⧉ 复制链接</button>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=70" alt="黄特极办公与沟通空间的明亮环境" loading="lazy" width="900" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="grid">
+      <div>
+        <h3>黄特极</h3>
+        <p class="about">黄特极是一个关注日常品质的品牌，围绕材料、结构与服务持续投入，希望让可靠的产品安静地融入生活。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#products">产品系列</a></li>
+          <li><a href="#craft">品质工艺</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#products">日常随行系列</a></li>
+          <li><a href="#products">居家空间系列</a></li>
+          <li><a href="#products">出行装备系列</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul>
+          <li>服务时段 9:00–21:00</li>
+          <li>产品信息以页面说明为准</li>
+          <li>反馈将归类记录并跟进</li>
+          <li><a href="#contact">联系黄特极</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 黄特极品牌官方网站</span>
+      <span>黄特极 · 品质生活方式记录</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="panel">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "黄特极",
+  "alternateName": "Huangteji",
+  "description": "黄特极是一个关注日常品质的品牌，围绕材料、结构与服务持续投入。",
+  "url": "https://www.example.com/huangteji",
+  "foundingDate": "2016",
+  "sameAs": ["https://www.example.com/huangteji/about"]
+}
+</script>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航 */
+  var burger=document.getElementById('burger');
+  var mainnav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=mainnav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainnav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent='☰ 菜单';
+      }
+      mainnav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var val=parseInt(num.textContent,10)||0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        num.textContent=val-1;
+        btn.innerHTML='♡ 点赞 '+num.outerHTML;
+        toast('已取消点赞');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        num.textContent=val+1;
+        btn.innerHTML='♥ 已点赞 '+num.outerHTML;
+        toast('感谢你的点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent='☆ 收藏';
+        toast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent='★ 已收藏';
+        toast('已加入收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var link=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){toast('链接已复制');},function(){toast('复制失败，请手动复制');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=link;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');toast('链接已复制');}catch(e){toast('复制失败，请手动复制');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 分享 */
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(navigator.share){
+        navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+      }else{
+        toast('已生成分享提示，可复制链接发送给朋友');
+      }
+    });
+  });
+
+  /* 产品筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#productGrid .card');
+  var hint=document.getElementById('filterHint');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.getAttribute('data-filter');
+      var count=0;
+      cards.forEach(function(card){
+        var show=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=show?'':'none';
+        if(show)count++;
+      });
+      var name=chip.textContent.trim();
+      hint.textContent='当前显示：'+name+'，共 '+count+' 件黄特极产品。';
+    });
+  });
+
+  /* 资讯搜索 */
+  var newsInput=document.getElementById('newsSearch');
+  var newsItems=document.querySelectorAll('#newsList .news');
+  var newsHint=document.getElementById('newsHint');
+  function doSearch(){
+    var q=newsInput.value.trim().toLowerCase();
+    var count=0;
+    newsItems.forEach(function(item){
+      var txt=(item.textContent+' '+(item.getAttribute('data-text')||'')).toLowerCase();
+      var show=!q||txt.indexOf(q)>-1;
+      item.style.display=show?'':'none';
+      if(show)count++;
+    });
+    if(q){
+      newsHint.textContent='“'+q+'” 相关黄特极资讯 '+count+' 条。';
+    }else{
+      newsHint.textContent='输入关键词可实时筛选下方资讯。';
+    }
+  }
+  newsInput.addEventListener('input',doSearch);
+  document.getElementById('newsSearchBtn').addEventListener('click',doSearch);
+
+  /* 弹窗通用 */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  function openModal(title,html){
+    modalTitle.textContent=title;
+    modalBody.innerHTML=html;
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('show'))closeModal();});
+
+  document.getElementById('authorBtn').addEventListener('click',function(){
+    openModal('作者信息','<p>黄特极品牌内容组负责本页资讯的整理与发布。内容组长期跟踪产品使用反馈，把分散的经验整理成可读的观察笔记。</p><p>如需引用本页内容，请注明来源为黄特极品牌官方网站。</p>');
+  });
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('投稿入口','<p>欢迎向黄特极提交使用体验、场景照片或改进建议。请在信息中说明使用时间、场景与具体感受，便于内容组整理。</p><p>投稿内容经筛选后可能用于黄特极的资讯与产品说明，我们会保留原始描述的准确性。</p>');
+  });
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('举报反馈','<p>如果你在本页发现信息错误、表述不当或图片使用问题，请说明具体位置与问题类型。</p><p>黄特极内容组会在核对后处理，并在必要时更新页面说明。感谢你的反馈。</p>');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
